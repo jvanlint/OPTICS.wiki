@@ -37,6 +37,25 @@ Step 4. Limit the list to just types other than `Missile`, `Parachutist` and `Ai
 
 `po4 = po3.exclude(obj_type__in=filterlist)`
 
+## All Enemy Direct Hits
+
+`so = SecondaryObject.objects.filter(event__mission__campaign_id=1)`
+
+`so2 = so.filter(event__action='HasBeenHitBy')`
+
+`so3 = so2.filter(event__primaryobject__country__in=filterlist)`
+
+
+Final step...need to retrieve the record from PrimaryObject with same id as event
+
+`
+for record in s03:
+...     print(record.name)
+...     print(record.event.action)
+...     po = PrimaryObject.objects.get(event = record.event.id)
+...     print(po.name)
+`
+
 
 ## Doing Group By type counting
 https://stackoverflow.com/questions/629551/how-to-query-as-group-by-in-django
