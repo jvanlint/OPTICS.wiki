@@ -36,3 +36,8 @@ Step 4. Limit the list to just types other than `Missile`, `Parachutist` and `Ai
 `filterlist=['Missile', 'Parachutist', 'Aircraft']`
 
 `po4 = po3.exclude(obj_type__in=filterlist)`
+
+
+## Doing Group By type counting
+https://stackoverflow.com/questions/629551/how-to-query-as-group-by-in-django
+https://docs.djangoproject.com/en/3.2/topics/db/aggregation/#topics-db-aggregation
