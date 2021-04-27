@@ -48,13 +48,17 @@ Step 4. Limit the list to just types other than `Missile`, `Parachutist` and `Ai
 
 Final step...need to retrieve the record from PrimaryObject with same id as event
 
-`
-for record in s03:
-...     print(record.name)
-...     print(record.event.action)
-...     po = PrimaryObject.objects.get(event = record.event.id)
-...     print(po.name)
-`
+
+`for record in s03:`
+
+`...     print(record.name)`
+
+`...     print(record.event.action)`
+
+`...     po = PrimaryObject.objects.get(event = record.event.id)`
+
+`...     print(po.name)`
+
 
 
 ## Doing Group By type counting
