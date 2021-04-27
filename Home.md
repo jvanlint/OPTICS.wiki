@@ -22,12 +22,15 @@ Step 1. Get a list of PrimaryObjects filtered by the CampaignID
 This could also work for a mission id. Which production version would probably dictate.
 
 Step 2. Limit this list to events that have the `HasBeenDestroyed` value in the action field.
+
 `po2 = po.filter(event__action='HasBeenDestroyed')`
 
-Step 3. Limit the countries to only 'ru' and 'xa' (or any defined countries that are enemy.
-filterlist = ['ru','xa'] 
-po3 = po2.filter(country__in=filterlist)
+Step 3. Limit the countries to only `ru` and `xa` (or any defined countries that are enemy.
+
+`filterlist = ['ru','xa'] `
+`po3 = po2.filter(country__in=filterlist)`
 
 Step 4. Limit the list to just types other than `Missile`, `Parachutist` and `Aircraft`
-filterlist=['Missile', 'Parachutist', 'Aircraft']
-po4 = po3.exclude(obj_type__in=filterlist)
+
+`filterlist=['Missile', 'Parachutist', 'Aircraft']`
+`po4 = po3.exclude(obj_type__in=filterlist)`
