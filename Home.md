@@ -1,3 +1,15 @@
 Welcome to the OPTICS wiki!
 
-Want to learn how to quickly use OPTICS. Click [here](https://github.com/jvanlint/OPTICS/wiki/Quick-Start-Guide-to-Using-O.P.T.I.C.S)
+This wiki serves several purposes including design documentation, user documentation and other related info to the O.P.T.I.C.S project.
+
+
+# TABLE OF CONTENTS
+
+### 1. FAQ
+
+We have an extensive FAQ page that should answer most queries.
+
+## 2. USER DOCUMENTATION
+
+Floydii from 161 Squadron has put together a [great guide](https://github.com/jvanlint/OPTICS/wiki/Quick-Start-Guide-to-Using-O.P.T.I.C.S) on how to use OPTICS for mission nights in your flying group. 
+
