@@ -1,1 +1,1 @@
-Floyddi article here.
+Download the basic User Guide PDF [here](https://drive.google.com/file/d/1axj3GAO_MjrM86IzglrHYhwZC1hBDUaE/view?usp=sharing).
