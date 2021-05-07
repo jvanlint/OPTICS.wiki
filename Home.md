@@ -7,7 +7,7 @@ This wiki serves several purposes including design documentation, user documenta
 
 ### 1. FAQ
 
-We have an extensive FAQ page that should answer most queries.
+We have an extensive [FAQ](https://github.com/jvanlint/OPTICS/wiki/F.A.Q.) page that should answer most queries.
 
 ## 2. USER DOCUMENTATION
 
