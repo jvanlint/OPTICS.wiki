@@ -11,5 +11,5 @@ We have an extensive [FAQ](https://github.com/jvanlint/OPTICS/wiki/F.A.Q.) page 
 
 ### 2. USER DOCUMENTATION
 
-Floydii from 161 Squadron has put together a [great guide](https://github.com/jvanlint/OPTICS/wiki/Quick-Start-Guide-to-Using-O.P.T.I.C.S) on how to use OPTICS for mission nights in your flying group. 
+Floydii has put together a [great guide](https://github.com/jvanlint/OPTICS/wiki/Quick-Start-Guide-to-Using-O.P.T.I.C.S) on how to use OPTICS for mission nights in your flying group. 
 
