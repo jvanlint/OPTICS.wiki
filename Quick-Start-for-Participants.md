@@ -24,7 +24,7 @@ The easiest way to do this is to use the mission sign-up function.
 
 ### 1^. Sign up to OPTICS 
 
-You only need to do this the first time you use it. Go to the  and you should see the screen shown below. Fill you everything with an asterisk. Additionally, you will need to fill out the 'Callsign' field for the purposes of signing up to a mission.
+You only need to do this the first time you use OPTICS. Go to the [Registration page](https://apps.deadfrogstudios.com/airops/register) and you should see the screen shown below. Fill you everything with an asterisk. Additionally, you will need to fill out the 'Callsign' field for the purposes of signing up to a mission.
 
 It is _strongly_ recommended that your Callsign matches the name you use in DCS and the one you use with the community whose mission you are flying in. Not doing this may result in confusion about who has signed up to a mission and possibly see your name removed from a slot!<br />
 
