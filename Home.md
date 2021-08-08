@@ -11,5 +11,5 @@ We have an extensive [FAQ](https://github.com/jvanlint/OPTICS/wiki/F.A.Q.) page 
 
 ### 2. USER DOCUMENTATION
 
-##  sss- Get yourself in a slot for a mission someone else is running. 
+* [Quick Start Guide](https://github.com/jvanlint/OPTICS/wiki/Quick-Start-Guide-to-Using-O.P.T.I.C.S-for-Mission-Participants) to Using O.P.T.I.C.S for Mission Participants
 
