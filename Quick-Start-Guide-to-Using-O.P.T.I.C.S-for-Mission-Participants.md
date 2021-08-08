@@ -1,4 +1,4 @@
-# QUICKSTART for Participants
+# Quick Start Guide to Using O.P.T.I.C.S for Mission Participants
 
 
 The great majority of O.P.T.I.C.S users will only really need to do the three following actions when using the system:
